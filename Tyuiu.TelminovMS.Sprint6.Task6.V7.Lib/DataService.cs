@@ -11,7 +11,7 @@ namespace Tyuiu.TelminovMS.Sprint6.Task6.V7.Lib
 
             for (int i = 0; i < lines.Length; i++)
             {
-                string[] words = lines[i].Split(' ');
+                string[] words = lines[i].Trim().Split(' ');
                 if (words.Length >= 3)
                 {
                     res += words[2] + " ";
